@@ -1,7 +1,7 @@
-cost = int(input('Item cost: '))
-discount = int(input('Discount percent: '))
+cost = float(input('Item cost: '))
+discount = float(input('Discount percent: '))
 
-cost_with_discount = cost * discount / 100
+cost_with_discount = cost * (100 - discount) / 100
 
 print()
 print('Cost with discount: ', cost_with_discount)

@@ -1,6 +1,6 @@
-food = int(input('Food: '))
-transport = int(input('Transport: '))
-entertainments = int(input('Entertainments: '))
+food = float(input('Food: '))
+transport = float(input('Transport: '))
+entertainments = float(input('Entertainments: '))
 
 total = food + transport + entertainments
 avg = total / 3
