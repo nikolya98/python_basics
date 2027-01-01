@@ -11,6 +11,9 @@ if category not in MENU:
 
 dish = input(f'Выберите блюдо из {", ".join(dish_name for dish_name in MENU[category])}: ')
 
+if dish not in MENU[category]:
+    raise ValueError('Некоррктный выбор')
+
 match dish:
     case 'чай':
         print('К оплате 8 у.е.')
